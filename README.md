@@ -1,21 +1,21 @@
 # Agent Skills
 
-A collection of Claude Code plugins.
+This repository is archived and its marketplace lists no plugins.
 
-## Installation
+The `wordpress-trac` plugin is replaced by the WordPress Trac MCP server: https://github.com/WordPress/trac-mcp
+
+To add it to Claude Code:
 
 ```sh
-claude plugin marketplace add sirreal/agent-skills
-claude plugin install wordpress-trac@sirreal
+claude mcp add --scope user --transport http wordpress-trac https://wordpress-trac-mcp-server-prod.a8c-aiops.workers.dev/mcp
 ```
 
-## Plugins
+To remove the old plugin and marketplace:
 
-### [wordpress-trac](./plugins/wordpress-trac/)
-
-Tools for working with WordPress Trac tickets, changesets, searches, and timeline activity.
-
-**Prerequisites:** PHP 8.4+, curl extension
+```sh
+claude plugin uninstall wordpress-trac@sirreal
+claude plugin marketplace remove sirreal
+```
 
 ## License
 
