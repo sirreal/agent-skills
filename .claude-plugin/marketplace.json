@@ -15,14 +15,6 @@
       "description": "Tools for working with WordPress Trac",
       "license": "GPL-2.0-or-later",
       "keywords": ["WordPress", "Trac", "Changeset", "ticket", "core"]
-    },
-    {
-      "source": "./plugins/phptools-lsp",
-      "name": "phptools-lsp",
-      "version": "1.0.0",
-      "description": "LSP server for DEVSENSE phptools",
-      "license": "GPL-2.0-or-later",
-      "keywords": ["PHP", "LSP"]
     }
   ]
 }
